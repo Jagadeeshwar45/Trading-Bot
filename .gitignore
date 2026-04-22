@@ -1,0 +1,44 @@
+# Virtual environment
+.tb_venv/
+.venv/
+venv/
+env/
+
+# Environment / secrets — NEVER commit API keys
+.env
+*.env
+
+# Logs
+logs/
+*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Flask session
+flask_session/
+instance/
